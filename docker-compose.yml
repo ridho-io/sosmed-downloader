@@ -1,0 +1,24 @@
+services:
+  fetchly:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: fetchly-app
+    ports:
+      - "8000:8000"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8000
+      - CORS_ORIGINS=http://localhost:8000,http://127.0.0.1:8000
+      - FILE_TTL_MINUTES=60
+      - MAX_CONCURRENT_DOWNLOADS=3
+      - MAX_DURATION_SECONDS=3600
+      - MAX_FILESIZE_BYTES=524288000
+    volumes:
+      - fetchly_downloads:/app/backend/downloads
+      - fetchly_data:/app/backend/data
+    restart: unless-stopped
+
+volumes:
+  fetchly_downloads:
+  fetchly_data:

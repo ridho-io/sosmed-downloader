@@ -1,0 +1,117 @@
+:root {
+  /* Light Theme Palette */
+  --bg-primary: #F4F3FB;
+  --bg-surface: #FFFFFF;
+  --bg-surface-subtle: rgba(241, 240, 250, 0.85);
+  --bg-surface-hover: rgba(232, 230, 248, 0.9);
+  --text-primary: #171923;
+  --text-secondary: #6F7585;
+  --text-tertiary: #9CA2B0;
+  --accent: #6558E8;
+  --accent-hover: #5649D9;
+  --accent-soft: rgba(101, 88, 232, 0.11);
+  --accent-soft-strong: rgba(101, 88, 232, 0.18);
+  --accent-glow: rgba(101, 88, 232, 0.28);
+  --border-color: rgba(226, 224, 242, 0.85);
+  --border-strong: rgba(206, 203, 230, 0.95);
+
+  /* Soft Liquid Glass System (Light) */
+  --ambient-top: radial-gradient(75% 55% at 78% 10%, rgba(154, 140, 255, 0.22) 0%, rgba(154, 140, 255, 0) 70%);
+  --ambient-bottom: radial-gradient(65% 50% at 15% 88%, rgba(196, 188, 255, 0.2) 0%, rgba(196, 188, 255, 0) 70%);
+  --glass-card-bg: rgba(255, 255, 255, 0.72);
+  --glass-card-fallback: rgba(255, 255, 255, 0.96);
+  --glass-sidebar-bg: rgba(255, 255, 255, 0.62);
+  --glass-dock-bg: rgba(255, 255, 255, 0.78);
+  --glass-tile-bg: rgba(255, 255, 255, 0.86);
+  --glass-input-bg: rgba(255, 255, 255, 0.82);
+  --glass-border: rgba(255, 255, 255, 0.85);
+  --glass-outline: rgba(114, 104, 212, 0.12);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  --glass-blur: 18px;
+  --backdrop-overlay: rgba(17, 18, 28, 0.36);
+
+  /* Semantic Colors */
+  --success: #10B981;
+  --success-soft: rgba(16, 185, 129, 0.13);
+  --warning: #F59E0B;
+  --warning-soft: rgba(245, 158, 11, 0.13);
+  --danger: #EF4444;
+  --danger-soft: rgba(239, 68, 68, 0.12);
+  --info: #3B82F6;
+  --info-soft: rgba(59, 130, 246, 0.12);
+
+  /* Depth & Shadows */
+  --shadow-xs: 0 2px 6px rgba(34, 29, 74, 0.04);
+  --shadow-sm: 0 8px 24px rgba(45, 38, 102, 0.065);
+  --shadow-md: 0 14px 36px rgba(45, 38, 102, 0.09);
+  --shadow-lg: 0 24px 54px rgba(31, 26, 78, 0.14);
+
+  /* Radii */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Layout & Safe Areas */
+  --nav-bottom-height: 76px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 150ms;
+  --duration-base: 220ms;
+}
+
+[data-theme='dark'] {
+  --bg-primary: #111218;
+  --bg-surface: #1B1D26;
+  --bg-surface-subtle: rgba(38, 41, 56, 0.78);
+  --bg-surface-hover: rgba(48, 52, 70, 0.88);
+  --text-primary: #F5F5F7;
+  --text-secondary: #999DAA;
+  --text-tertiary: #6C7282;
+  --accent: #8B80FF;
+  --accent-hover: #9B91FF;
+  --accent-soft: rgba(139, 128, 255, 0.16);
+  --accent-soft-strong: rgba(139, 128, 255, 0.25);
+  --accent-glow: rgba(139, 128, 255, 0.26);
+  --border-color: rgba(255, 255, 255, 0.085);
+  --border-strong: rgba(255, 255, 255, 0.14);
+
+  /* Soft Liquid Glass System (Dark) */
+  --ambient-top: radial-gradient(75% 55% at 78% 8%, rgba(139, 128, 255, 0.16) 0%, rgba(139, 128, 255, 0) 70%);
+  --ambient-bottom: radial-gradient(65% 50% at 15% 88%, rgba(92, 82, 196, 0.12) 0%, rgba(92, 82, 196, 0) 70%);
+  --glass-card-bg: rgba(27, 29, 38, 0.74);
+  --glass-card-fallback: rgba(27, 29, 38, 0.96);
+  --glass-sidebar-bg: rgba(21, 23, 31, 0.78);
+  --glass-dock-bg: rgba(24, 26, 36, 0.82);
+  --glass-tile-bg: rgba(34, 37, 49, 0.85);
+  --glass-input-bg: rgba(17, 18, 24, 0.68);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-outline: rgba(255, 255, 255, 0.07);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  --backdrop-overlay: rgba(0, 0, 0, 0.62);
+
+  --success: #34D399;
+  --success-soft: rgba(52, 211, 153, 0.14);
+  --warning: #FBBF24;
+  --warning-soft: rgba(251, 191, 36, 0.14);
+  --danger: #F87171;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+  --info: #60A5FA;
+  --info-soft: rgba(96, 165, 250, 0.14);
+
+  --shadow-xs: 0 2px 8px rgba(0, 0, 0, 0.26);
+  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.34);
+  --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 24px 54px rgba(0, 0, 0, 0.56);
+}

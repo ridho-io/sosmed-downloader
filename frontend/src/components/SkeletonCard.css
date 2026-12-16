@@ -1,0 +1,49 @@
+.skeleton-card {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.skeleton-card__top {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.skeleton-card__thumb {
+  width: 112px;
+  height: 76px;
+  flex-shrink: 0;
+}
+
+.skeleton-card__meta {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.skeleton-card__line {
+  height: 14px;
+  width: 100%;
+}
+
+.skeleton-card__line--short {
+  width: 62%;
+}
+
+.skeleton-card__line--xs {
+  width: 38%;
+  height: 12px;
+}
+
+.skeleton-card__actions {
+  display: flex;
+  gap: 10px;
+}
+
+.skeleton-card__pill {
+  height: 44px;
+  flex: 1;
+}

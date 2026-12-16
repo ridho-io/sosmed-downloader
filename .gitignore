@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+backend/.venv/
+backend/venv/
+
+# Environment & local DB/downloads
+.env
+backend/.env
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+backend/downloads/*
+!backend/downloads/.gitkeep
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+.tools/

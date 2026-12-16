@@ -1,0 +1,212 @@
+.download-card {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.download-card--compact {
+  padding: 10px 12px;
+  gap: 10px;
+  background-color: var(--glass-tile-bg);
+  border-color: var(--border-color);
+  box-shadow: var(--shadow-xs), var(--glass-highlight);
+}
+
+.download-card__top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.download-card__thumb {
+  position: relative;
+  width: 78px;
+  height: 52px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background-color: var(--bg-surface-subtle);
+  border: 1px solid var(--border-color);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-tertiary);
+}
+
+.download-card__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.download-card__play-dot {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: rgba(17, 18, 28, 0.55);
+  backdrop-filter: blur(4px);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.download-card__body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.download-card__title {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.download-card__meta-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.download-card__dot-sep {
+  opacity: 0.55;
+}
+
+.download-card__right-compact {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.download-card__quick-save {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid rgba(101, 88, 232, 0.16);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color var(--duration-fast) var(--ease-out),
+    color var(--duration-fast) var(--ease-out),
+    transform 110ms var(--ease-out);
+}
+
+.download-card__quick-save:hover {
+  background-color: var(--accent);
+  color: #FFFFFF;
+}
+
+.download-card__quick-save:active {
+  transform: scale(0.94);
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+.status-pill--queued {
+  background-color: var(--bg-surface-subtle);
+  color: var(--text-secondary);
+}
+
+.status-pill--downloading,
+.status-pill--processing {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+}
+
+.status-pill--completed {
+  background-color: var(--success-soft);
+  color: var(--success);
+}
+
+.status-pill--failed {
+  background-color: var(--danger-soft);
+  color: var(--danger);
+}
+
+.status-pill--cancelled {
+  background-color: var(--warning-soft);
+  color: var(--warning);
+}
+
+.download-card__progress-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.download-card__progress-track {
+  width: 100%;
+  height: 6px;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-surface-subtle);
+  overflow: hidden;
+}
+
+.download-card__progress-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background-color: var(--accent);
+  transition: width 260ms var(--ease-out);
+}
+
+.download-card__progress-stats {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.download-card__error {
+  font-size: 0.8125rem;
+  color: var(--danger);
+  background-color: var(--danger-soft);
+  padding: 8px 11px;
+  border-radius: var(--radius-sm);
+  line-height: 1.4;
+}
+
+.download-card__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.download-card__actions .btn-main {
+  flex: 1;
+}
+
+@media (max-width: 479px) {
+  .status-pill--compact-text {
+    display: none;
+  }
+}

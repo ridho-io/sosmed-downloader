@@ -1,0 +1,81 @@
+.dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  background-color: var(--backdrop-overlay);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.dialog-card {
+  width: 100%;
+  max-width: 390px;
+  background-color: var(--glass-card-fallback);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg), var(--glass-highlight);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  .dialog-card {
+    background-color: var(--glass-dock-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+}
+
+.dialog-card__header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dialog-card__icon {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dialog-card__icon--danger {
+  background-color: var(--danger-soft);
+  color: var(--danger);
+}
+
+.dialog-card__icon--default {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+}
+
+.dialog-card__title {
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.dialog-card__message {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.dialog-card__actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.dialog-card__actions .btn {
+  flex: 1;
+}

@@ -1,0 +1,18 @@
+.platform-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px 3px 6px;
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.platform-badge--inline {
+  padding: 0;
+  background-color: transparent !important;
+  color: var(--text-secondary) !important;
+  border-radius: 0;
+}
